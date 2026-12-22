@@ -16,6 +16,6 @@
     "hibira-chat-push": "file:plugins/hibira-chat-push"
   },
   "devDependencies": {
-    "@capacitor/cli": "8.6.3"
+    "@capacitor/cli": "8.7.1"
   }
 }
